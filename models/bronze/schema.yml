@@ -1,0 +1,9 @@
+version: 2
+
+Sources:
+      -name: stg_2_target
+       database: "{{('dbtcloud')}}"
+       schema: dbt_schema
+       tables:
+          -name: Doctors
+          -name: Patients
