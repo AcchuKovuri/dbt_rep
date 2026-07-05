@@ -1,8 +1,25 @@
 version: 2
+
 sources:
-    - name: stg_2_target
-      database: "{{('dbtcloud')}}"
-      schema: dbt_schema
-      tables:
-        - name: doctors
-        - name: patients
+  - name: stg_2_target
+    database: dbtcloud
+    schema: dbt_schema
+
+    tables:
+      - name: doctors
+        columns:
+          - name: doctor_id
+            tests:
+              - unique
+              - not_null
+
+          - name: doctor_name
+            tests:
+              - not_null
+
+      - name: patients
+        columns:
+          - name: patient_id
+            tests:
+              - unique
+              - not_null
