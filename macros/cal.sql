@@ -1,3 +1,1 @@
-{%macro cal(a,b)%}
-{{a}}+{{b}}
-{%endmacro%}
+{% macro cal(a, b) %} {{ a }}+{{ b }} {% endmacro %}
